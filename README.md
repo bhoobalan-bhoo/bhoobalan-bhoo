@@ -17,6 +17,7 @@ class Developer:
     def __init__(self):
         self.name = "Bhoobalan B R"
         self.role = "Software Development Engineer 2"
+        self.at = "Codestax.Ai"
         
     def current_focus(self):
         return ["ClickHouse", "LangChain", "LLMs", "AI Taxonomies"]
