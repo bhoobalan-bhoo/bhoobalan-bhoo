@@ -16,7 +16,7 @@ Location: `~/india/` | Mode: `--full-stack --backend-focused`
 class Developer:
     def __init__(self):
         self.name = "Bhoobalan B R"
-        self.role = "Software Developer Engineer 2"
+        self.role = "Software Development Engineer 2"
         
     def current_focus(self):
         return ["ClickHouse", "LangChain", "LLMs", "AI Taxonomies"]
