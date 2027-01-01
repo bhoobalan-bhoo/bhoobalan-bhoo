@@ -16,12 +16,10 @@ Location: `~/india/` | Mode: `--full-stack --backend-focused`
 class Developer:
     def __init__(self):
         self.name = "Bhoobalan B R"
-        self.role = "Software Developer"
-        self.education = {"degree": "CSE", "cgpa": 8.9}
-        self.status = "actively_job_hunting"
+        self.role = "Software Developer Engineer 2"
         
     def current_focus(self):
-        return ["ClickHouse", "LangChain", "LLMs", "LCM's"]
+        return ["ClickHouse", "LangChain", "LLMs", "AI Taxonomies"]
     
     def interests(self):
         return [
